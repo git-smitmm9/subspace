@@ -31,10 +31,10 @@ version = "4.0.2"
 default-features = false
 version = "0.9.8"
 
-# TODO: Remove this dependency
-[dependencies.sp-consensus-spartan]
+[dependencies.subspace-core-primitives]
+default-features = false
 version = "0.1.0"
-path = "../sp-consensus-spartan"
+path = "../subspace-core-primitives"
 
 # TODO: Nothing is exposed in no-std environment at the moment :(
 [features]
@@ -44,5 +44,5 @@ std = [
     # Can't enable this in platform-specific way, see https://github.com/rust-lang/cargo/issues/1197
     "sha2/asm",
     "sha2/std",
-    "sp-consensus-spartan/std",
+    "subspace-core-primitives/std",
 ]
