@@ -16,6 +16,7 @@ codec = { package = "parity-scale-codec", version = "3.2.1", default-features = 
 frame-support = { version = "4.0.0-dev", default-features = false, git = "https://github.com/subspace/substrate", rev = "100d6c90d4122578006a47c1dcaf155b9c685f34" }
 frame-system = { version = "4.0.0-dev", default-features = false, git = "https://github.com/subspace/substrate", rev = "100d6c90d4122578006a47c1dcaf155b9c685f34" }
 log = { version = "0.4.17", default-features = false }
+pallet-receipts = { version = "0.1.0", default-features = false, path = "../pallet-receipts" }
 scale-info = { version = "2.3.1", default-features = false, features = ["derive"] }
 sp-core = { version = "7.0.0", default-features = false, git = "https://github.com/subspace/substrate", rev = "100d6c90d4122578006a47c1dcaf155b9c685f34" }
 sp-domains = { version = "0.1.0", default-features = false, path = "../sp-domains" }
@@ -36,6 +37,7 @@ std = [
   "scale-info/std",
   "sp-core/std",
   "sp-domains/std",
+  "pallet-receipts/std",
   "sp-runtime/std",
   "sp-std/std",
 ]
