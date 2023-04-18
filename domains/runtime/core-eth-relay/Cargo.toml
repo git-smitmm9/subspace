@@ -69,6 +69,7 @@ std = [
 	"pallet-balances/std",
 	"pallet-domain-registry/std",
 	"pallet-executor-registry/std",
+	"pallet-feeds/std",
 	"pallet-messenger/std",
 	"pallet-sudo/std",
 	"pallet-transaction-payment-rpc-runtime-api/std",
