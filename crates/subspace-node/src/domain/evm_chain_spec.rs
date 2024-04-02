@@ -17,6 +17,7 @@
 //! EVM domain configurations.
 
 use crate::chain_spec_utils::chain_spec_properties;
+use crate::domain::cli::SpecId;
 use domain_runtime_primitives::{AccountId20Converter, MultiAccountId};
 use evm_domain_runtime::{
     AccountId, BalancesConfig, EVMChainIdConfig, EVMConfig, Precompiles, RuntimeGenesisConfig,
@@ -129,13 +130,6 @@ pub fn load_chain_spec(spec_id: &str) -> Result<Box<dyn sc_cli::ChainSpec>, Stri
         path => GenericChainSpec::from_json_file(std::path::PathBuf::from(path))?,
     };
     Ok(Box::new(chain_spec))
-}
-
-#[derive(Debug, Copy, Clone)]
-pub enum SpecId {
-    Dev,
-    Gemini,
-    DevNet,
 }
 
 pub fn get_testnet_genesis_by_spec_id(spec_id: SpecId) -> RuntimeGenesisConfig {
