@@ -25,7 +25,7 @@
       "/dns/bootstrap-1.mainnet.subspace.network/tcp/30533/p2p/12D3KooW9sMSK3i9pkPQaQJgWkVVeN7gzrgHD6kAGQKuycqUAWVY",
       "/dns/bootstrap-2.mainnet.subspace.network/tcp/30533/p2p/12D3KooWHdDp7SNhogdPk5yi6tUSXDtr4k9mp6f89sHtak6fyRee"
     ],
-    "potExternalEntropy": null,
+    "potExternalEntropy": "00000000000000000000d695f8a14ff24a8dfb68245cec4a4b6787de86e232fe",
     "ss58Format": 6094,
     "tokenDecimals": 18,
     "tokenSymbol": "AI3"
