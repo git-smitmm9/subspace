@@ -18,7 +18,12 @@
   ],
   "protocolId": "autonomys-mainnet",
   "properties": {
-    "domainsBootstrapNodes": {},
+    "domainsBootstrapNodes": {
+      "0": [
+        "/dns/bootstrap-0.auto-evm.mainnet.autonomys.xyz/tcp/30334/p2p/12D3KooWGiL62xRp7jcSUVU7JBEQXRdEGEDhkahqsfiAWG9z5G9x",
+        "/dns/bootstrap-1.auto-evm.mainnet.autonomys.xyz/tcp/30334/p2p/12D3KooWH1svwqdY3JpidtNSJrASGkpR3a9wvAM2N4dRUiBcw6eU"
+      ]
+    },
     "dsnBootstrapNodes": [
       "/dns/bootstrap-0.mainnet.subspace.foundation/tcp/30533/p2p/12D3KooWDAgkTJCxgRQZfC6fgm2L4jmnz2CfJR2bjjZPDfG6csnG",
       "/dns/bootstrap-0.mainnet.subspace.network/tcp/30533/p2p/12D3KooWPP8rmuVCeLmbhEwr3caeLii57eRBcJZQvXFVsxwTKX1K",
